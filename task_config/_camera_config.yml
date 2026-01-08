@@ -10,8 +10,8 @@ Large_L515:
 
 D435:
   fovy: 37
-  w: 320
-  h: 240
+  w: 640
+  h: 480
 
 Large_D435:
   fovy: 37

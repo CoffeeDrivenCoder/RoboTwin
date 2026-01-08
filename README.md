@@ -69,6 +69,23 @@ See [RoboTwin 2.0 Tasks Doc](https://robotwin-platform.github.io/doc/tasks/index
 
 > Please Refer to [RoboTwin 2.0 Document (Usage)](https://robotwin-platform.github.io/doc/usage/index.html) for more details.
 
+## Text-to-Scene Video (LLM)
+Generate a scene JSON from a text instruction and render a 5s video:
+
+```bash
+python sence_create/text_to_video.py \
+  --instruction "Place a hammer near the center and a red box to the right." \
+  --video-out scene_from_text.mp4
+```
+
+Render directly from a JSON file:
+
+```bash
+python sence_create/run_sence.py --json sence_create/sence.json --output scene_demo.mp4
+```
+
+Note: configure your LLM key/provider in `code_gen/gpt_agent.py` before running.
+
 ## Data Collection
 We provide over 100,000 pre-collected trajectories as part of the open-source release [RoboTwin Dataset](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/tree/main/dataset).
 However, we strongly recommend users to perform data collection themselves due to the high configurability and diversity of task and embodiment setups.
